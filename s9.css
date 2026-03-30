@@ -1,0 +1,47 @@
+header{
+    background-color: rgb(3, 85, 3);
+    text-align: center;
+    padding: 15px;
+}
+header h1,p{
+    color: white;
+}
+div{
+    padding-bottom: 10px;
+    text-align: center;
+}
+section{
+    display: inline-block;
+    margin: 15px;
+}
+.b1{
+    background-color: rgb(23, 130, 23);
+}
+.b2{
+    background-color: rgb(255, 255, 0);
+}
+section img{
+    border: 1px solid black;
+    width: 200px;
+    height: 150px;
+}
+.card{
+    border: 1px solid black;
+    padding: 5px;
+    margin: 10px;
+}
+section h2,h4,h3{
+    text-align: center;
+}
+span{
+    padding-left: 60px;
+}
+section h4{
+    color: red;
+}
+.b3{
+    background-color: black;
+    text-align: center;
+    padding-top: 8px;
+}
+    
